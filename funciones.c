@@ -32,6 +32,21 @@ Carrera crearCarrera(int contC){
     return carrera;
 }
 
+void editarCarrera(Carrera *carreras, int contC){
+    Carrera *carrera;
+    char nNombre[100];
+    printf("Seleccione la carrera a editar:\n");
+    imprimirCarreras(carreras,contC);
+    printf(">> ");
+    int idCarrera = validarFloatRango(0,contC-1);
+    carrera = (carreras + idCarrera);
+    printf("Ingrese el nuevo nombre de la carrera: ");
+    leerCadena(nNombre,100);
+    strcpy(carrera->nombre,nNombre);
+    printf("Se edito la carrera\n");
+
+}
+
 Materia crearMateria(int contM){
     Materia materia;
     printf("Ingrese los datos de la materia:\n");

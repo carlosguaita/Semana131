@@ -37,3 +37,4 @@ Materia crearMateria(int contM);
 void imprimirMaterias(Materia *materias, int contM);
 Estudiante crearEstudiante(int contE, Carrera *carrera, int contC);
 void imprimirEstudiantes(Estudiante *estudiantes, int contE);
+void editarCarrera(Carrera *carreras, int contC);
